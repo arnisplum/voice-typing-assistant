@@ -4,4 +4,6 @@ soundfile
 numpy
 pynput
 pyautogui
+openai
+python-dotenv
 
